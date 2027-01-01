@@ -3,11 +3,11 @@ This is a project for internal use for scheduling recurring tasks.
 Environment variables
 ---------------------
 
-Various environment variables are required
+See `.env.example` for local settings and a checklist of deployment variables.
 
 The deploy (on Vercel, Netlify, etc.) needs:
 - `CONVEX_DEPLOY_KEY`: generated from the Convex dashboard, used when deploying
-- `NEXT_PUBLIC_CONVEX_CLOUD_URL`: the URL of the Convex deployment (of the form
+- `NEXT_PUBLIC_CONVEX_URL`: the URL of the Convex deployment (of the form
   `https://xxx.convex.cloud`), sent to and used by the client to connect to the
   right Convex instance
 - `NEXT_PUBLIC_VAPID_PUBLIC_KEY`: public Vapid key, sent to and used by the
